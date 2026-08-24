@@ -1,0 +1,26 @@
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Modèles (trop lourds)
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Images de test
+*.jpg
+*.png
+*.jpeg
+*.bmp
+
+# Environnement virtuel
+venv/
+env/
+.venv/
+
+# Fichiers temporaires
+temp_analysis.jpg
+*.log
